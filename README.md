@@ -23,11 +23,12 @@ O objetivo é servir como material de estudo e referência prática para integra
 ---
 
 ## O que você encontrará aqui
-- /Examples: targets ou samples demonstrando cenários (colocação de objetos, medição, ancoragem).
-- /Assets: modelos 3D (.usdz), texturas e recursos usados nas demos.
-- /Sources: código fonte com setup de ARView, ARSession e handlers de interação.
-- /Notes: observações sobre limitações, compatibilidade e otimizações.
-- READMEs específicos em cada exemplo com instruções de execução.
+- HelloWorldWithAR.xcodeproj — o projeto/esquema principal do Xcode que contém o target de exemplo.
+- /HelloWorldWithAR — o app de exemplo que demonstra um fluxo básico de AR com RealityKit/ARKit:
+  - Swift source files: CustomARView.swift, Model.swift, PlacementView.swift, PlacementSettings.swift, SessionSettings.swift, entre outros.
+  - HelloWorldWithARApp.swift e views SwiftUI (ContentView, ControlView, BrowserView, SettingsView).
+  - /3D Assets e Assets.xcassets — modelos 3D, texturas e recursos usados pelo exemplo.
+- /HelloWorldWithARTests e /HelloWorldWithARUITests — targets de teste unitário e UI tests incluídos no projeto.
 
 ---
 
